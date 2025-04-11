@@ -1,18 +1,54 @@
-# HU1: Como administrador, quiero registrar nuevos productos para tenerlos disponibles en el inventario.
-
+HU1: Registro de Productos
+Como administrador de inventario
+Quiero poder registrar nuevos productos
+Para mantener actualizado el catálogo de productos
 ***
 
-HU2: Como administrador, quiero consultar los productos registrados para saber qué hay en inventario.
 
+Criterios de aceptación:
+
+Debo poder enviar nombre, código, precio y cantidad
+
+El código debe ser único
+
+El sistema debe calcular automáticamente el valor total
+
+Debo recibir confirmación del registro exitoso
 ***
 
-HU3: Como administrador, quiero actualizar productos para corregir información o cambiar el precio/cantidad.
 
+HU2: Consulta de Productos
+Como empleado de almacén
+Quiero consultar información de productos
+Para conocer disponibilidad y valores
 ***
 
-HU4: Como sistema, quiero calcular automáticamente el valor total del producto cada vez que se actualicen el precio o la cantidad, para mantener los datos actualizados.
 
+Criterios de aceptación:
+
+Debo poder buscar por código de producto
+
+La respuesta debe incluir todos los campos (nombre, código, precio, cantidad, valor total)
+
+Debo recibir error si el producto no existe
 ***
 
-HU5: Como desarrollador, quiero que los servicios se comuniquen por HTTP para mantener una arquitectura desacoplada.
+
+HU3: Actualización de Productos
+Como gerente de inventario
+Quiero actualizar precio o cantidad de productos
+Para reflejar cambios en el inventario
+***
+
+
+Criterios de aceptación:
+
+Debo poder modificar precio unitario
+
+Debo poder modificar cantidad disponible
+
+El valor total debe actualizarse automáticamente
+
+Debo recibir confirmación de la actualización
+***
 
