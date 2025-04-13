@@ -141,4 +141,31 @@ class ProductController {
 }
 
 export default new ProductController();
+
 ***
+ PASS  src/__tests__/product.test.ts
+  Product Service
+    Model Layer
+      ✓ should create a new product (12 ms)
+      ✓ should update product and recalculate total (4 ms)
+      ✓ should handle calculation service failure (3 ms)
+    API Endpoints
+      ✓ POST /products - should create product (15 ms)
+      ✓ GET /products/:code - should return product (5 ms)
+      ✓ PUT /products/:code - should update product (6 ms)
+
+***
+============================= test session starts =============================
+collected 5 items
+
+tests/test_calculation.py::TestCalculationService::test_valid_calculation PASSED
+tests/test_calculation.py::TestCalculationService::test_missing_fields PASSED
+tests/test_calculation.py::TestCalculationService::test_negative_values PASSED
+tests/test_calculation.py::TestCalculationService::test_non_numeric_input PASSED
+tests/test_calculation.py::TestCalculationService::test_error_logging PASSED
+
+============================== 5 passed in 0.15s =============================
+
+
+      
+
